@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Sommer Fruchtfang - Urlaub am Strand</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="sky">
+      <div class="sun">
+        <div class="sun-core"></div>
+        <div class="sun-face">
+          <div class="eye left"></div>
+          <div class="eye right"></div>
+          <div class="smile"></div>
+        </div>
+      </div>
+
+      <div class="cloud cloud1"></div>
+      <div class="cloud cloud2"></div>
+      <div class="cloud cloud3"></div>
+
+    </div>
+
+    <div class="sea"></div>
+    <div class="sand"></div>
+
+    <div class="palm palm-left">
+      <div class="trunk"></div>
+      <div class="leaf l1"></div>
+      <div class="leaf l2"></div>
+      <div class="leaf l3"></div>
+      <div class="leaf l4"></div>
+      <div class="leaf l5"></div>
+      <div class="coconut c1"></div>
+      <div class="coconut c2"></div>
+    </div>
+
+    <div class="palm palm-right">
+      <div class="trunk"></div>
+      <div class="leaf l1"></div>
+      <div class="leaf l2"></div>
+      <div class="leaf l3"></div>
+      <div class="leaf l4"></div>
+      <div class="leaf l5"></div>
+      <div class="coconut c1"></div>
+    </div>
+
+    <div class="beachball"></div>
+    <div class="sandcastle">
+      <div class="tower"></div>
+      <div class="tower t2"></div>
+      <div class="tower t3"></div>
+      <div class="flag"></div>
+    </div>
+
+    <header class="hud">
+      <div class="hud-box">
+        <span class="label">Punkte</span>
+        <span id="score">0</span>
+      </div>
+      <div class="hud-box">
+        <span class="label">Leben</span>
+        <span id="lives">&#10084;&#10084;&#10084;</span>
+      </div>
+      <div class="hud-box">
+        <span class="label">Zeit</span>
+        <span id="time">60</span>s
+      </div>
+      <div class="hud-box">
+        <span class="label">Rekord</span>
+        <span id="best">0</span>
+      </div>
+    </header>
+
+    <main id="game" aria-label="Spielfeld"></main>
+
+    <div id="overlay" class="overlay">
+      <div class="panel">
+        <h1>&#127796; Sommer Fruchtfang &#127796;</h1>
+        <p class="subtitle">Urlaubsspass am sonnigen Strand</p>
+        <ul class="rules">
+          <li>&#127817; Fange fallende Fruechte mit deinem Strandkorb</li>
+          <li>&#9201; Du hast 60 Sekunden Zeit</li>
+          <li>&#127813; Wassermelone = 5 Punkte</li>
+          <li>&#127820; Ananas = 4 Punkte</li>
+          <li>&#127819; Banane = 3 Punkte</li>
+          <li>&#127818; Erdbeere = 2 Punkte</li>
+          <li>&#127822; Apfel = 1 Punkt</li>
+          <li>&#127770; Sonne fangen = +5 Sekunden!</li>
+          <li>&#129429; Qualle ausweichen - sie kostet ein Leben!</li>
+          <li>&#11013;&#10145; Bewege mit Pfeiltasten oder Maus / Finger</li>
+        </ul>
+        <button id="startBtn" class="start-btn">Urlaub starten!</button>
+      </div>
+    </div>
+
+    <script src="game.js"></script>
+  </body>
+</html>
